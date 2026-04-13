@@ -1,0 +1,19 @@
+username  = haoxiang
+email = hx040726@qq.com
+password  = hx040726
+
+
+createsuperuser
+Username: renbuzhudaraoni
+Email address: hx040726@qq.com
+Password:
+Password (again):
+The password is too similar to the email address.
+Bypass password validation and create user anyway? [y/N]: Y
+Superuser created successfully.
+
+
+宝塔密码
+17550127165
+Hx040726
+email  hx040726@qq.com
